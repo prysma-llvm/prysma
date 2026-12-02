@@ -1,6 +1,6 @@
 # Prysma Programming Language
 
-![Prysma Logo](img/prysma.svg)
+<img src="img/prysma.svg" alt="Logo de Prysma" width="250"/>
 
 [![CI](https://github.com/Zyphorah/Prysma/actions/workflows/ci.yml/badge.svg)](https://github.com/Zyphorah/Prysma/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
